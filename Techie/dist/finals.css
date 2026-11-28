@@ -1,0 +1,5 @@
+.theme-basics .course-art{background:radial-gradient(circle at 80% 10%,#fac9c6,transparent 60%),linear-gradient(130deg,#f6e7ec,#d8a9b4)}
+.theme-arrays .course-art{background:radial-gradient(circle at 80% 10%,#e2c9e7,transparent 60%),linear-gradient(130deg,#f3e8f3,#cdb1ce)}
+.theme-objects .course-art{background:radial-gradient(circle at 80% 10%,#f3d2bd,transparent 60%),linear-gradient(130deg,#f5ece7,#d7b6a9)}
+.theme-basics.course-intro,.theme-arrays.course-intro,.theme-objects.course-intro{background:linear-gradient(130deg,#efdae3,#fff)}
+.detail-card strong{overflow-wrap:anywhere}.profile-course-grades>button{min-width:0}
